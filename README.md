@@ -1,28 +1,12 @@
 # XLAutoMAIL - 엑셀 오토메일
 
-Excel에서 수신자 목록과 메일 양식을 관리하고, Outlook으로 수신자별 메일을 작성·발송하는 VBA 도구입니다. 같은 안내문을 여러 사람에게 보내면서 이름, 금액, 이미지, 첨부파일 등을 각각 다르게 넣는 업무에 사용할 수 있습니다.
+Excel에서 수신자 목록과 메일 양식을 관리하고, Outlook으로 수신자별 메일을 작성·발송하는 VBA 도구입니다. 같은 안내문을 여러 사람에게 보내면서 이름, 내용, 이미지, 첨부파일 등을 각각 다르게 넣는 업무에 사용할 수 있습니다.
 
 ## v1.1 다운로드
 
 **[XLAutoMAIL_V1.1.zip 다운로드](https://github.com/hauovv/XLAutoMAIL/raw/refs/heads/main/files/XLAutoMAIL_V1.1.zip)** · 약 1.19MB
 
 Excel 파일과 샘플 첨부파일·이미지를 함께 묶은 패키지입니다. ZIP 전체를 압축 해제한 후 사용하세요.
-
-```text
-XLAutoMAIL_V1.1/
-├─ XLAutoMAIL_V1.1.xlsm
-├─ Attachment/
-│  ├─ 1번수신자.pdf
-│  ├─ 2번수신자.pdf
-│  ├─ 3번수신자.pdf
-│  ├─ 4번수신자.pdf
-│  └─ 5번수신자.pdf
-└─ Image/
-   ├─ Logo.jpg
-   └─ YETS_flow.jpg
-```
-
-[이전 버전 v1.0.1 다운로드](https://github.com/hauovv/XLAutoMAIL/raw/refs/heads/main/files/XLAutoMAIL_V1.0.1.zip)
 
 ## 사용 환경
 
